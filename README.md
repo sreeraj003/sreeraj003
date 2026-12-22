@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **MERN Stack**
 
-- 🌐 Personal web [Sreeraj_K](https://drive.google.com/file/d/1NyF2cLOaPA_BAzLvRJ18ulK68Tl2I7-C/view?usp=drivesdk)
+- 🌐 Personal web [Sreeraj_K](https://sreeraj003.onrender.com)
 
 - 📫 How to reach me **sreerajk9072@gmail.com**
 
