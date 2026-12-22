@@ -5,7 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sreeraj003&label=Profile%20views&color=0e75b6&style=flat" alt="sreeraj003" /> </p>
 
-- 📝 Checkout my [Resume](https://drive.google.com/file/d/1NyF2cLOaPA_BAzLvRJ18ulK68Tl2I7-C/view?usp=drivesdk)
+- 📝 Checkout my [Resume]([https://drive.google.com/file/d/1NyF2cLOaPA_BAzLvRJ18ulK68Tl2I7-C/view?usp=drivesdk](https://drive.google.com/file/d/1NyF2cLOaPA_BAzLvRJ18ulK68Tl2I7-C/view?usp=drivesdk))
 
 - 🌱 I’m currently learning **MERN Stack**
 
